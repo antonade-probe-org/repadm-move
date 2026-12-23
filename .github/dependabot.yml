@@ -1,8 +1,8 @@
 version: 2
 updates:
-  - package-ecosystem: npm
-    directory: /
+  - package-ecosystem: terraform
+    directory: /tf
     schedule:
       interval: monthly
-    pull-request-branch-name:
-      template: "gate/{dependency}"
+    cooldown:
+      default-days: 0
